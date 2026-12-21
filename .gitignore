@@ -1,0 +1,21 @@
+# Build output
+*.exe
+*.pdb
+bin/
+obj/
+build/
+*.app/
+.build/
+
+# Runtime files the switcher writes next to itself
+settings.ini
+hidden-windows.txt
+switcher.log
+config.json
+state.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
